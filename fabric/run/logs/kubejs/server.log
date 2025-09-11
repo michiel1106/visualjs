@@ -1,20 +1,20 @@
-[10:07:05] [INIT] KubeJS 2001.6.4-build.138; MC 2001 fabric
-[10:07:05] [INIT] Loaded plugins:
-[10:07:05] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricPlugin
-[10:07:05] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricClientPlugin
-[10:07:05] [INFO] example.js#5: Hello, World! (Loaded server scripts)
-[10:07:05] [INFO] Loaded script server_scripts:example.js in 0.006 s
-[10:07:05] [INFO] Loaded 1/1 KubeJS server scripts in 0.012 s with 0 errors and 0 warnings
-[10:07:05] [INFO] Scripts loaded
-[10:07:05] [INFO] Initializing recipe event...
-[10:07:05] [INFO] Processing recipes...
-[10:07:05] [INFO] Found 1174 recipes in 25.54 ms
-[10:07:05] [INFO] example.js#32: Hello! The recipe event has fired!
-[10:07:05] [INFO] Posted recipe events in 14.23 ms
-[10:07:05] [INFO] Added 2 recipes, removed 0 recipes, modified 0 recipes, with 0 failed recipes in 15.16 ms
-[10:07:05] [INFO] ======== Debug output of all added recipes ========
-[10:07:05] [INFO] minecraft:kjs/stone: {"type":"minecraft:crafting_shaped","result":{"item":"minecraft:stone","count":3},"pattern":["A B"," C ","B A"],"key":{"A":{"item":"minecraft:andesite"},"B":{"item":"minecraft:diorite"},"C":{"item":"minecraft:granite"}}}
-[10:07:05] [INFO] minecraft:kjs/stone_2: {"type":"minecraft:crafting_shaped","result":{"item":"minecraft:stone","count":3},"pattern":["A B"," C ","B A"],"key":{"A":{"item":"minecraft:andesite"},"B":{"item":"minecraft:diorite"},"C":{"item":"minecraft:granite"}}}
-[10:07:05] [INFO] ======== Debug output of all modified recipes ========
-[10:07:05] [INFO] ======== Debug output of all removed recipes ========
-[10:07:07] [INFO] Server resource reload complete!
+[23:40:01] [INIT] KubeJS 2001.6.4-build.138; MC 2001 fabric
+[23:40:01] [INIT] Loaded plugins:
+[23:40:01] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricPlugin
+[23:40:01] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricClientPlugin
+[23:40:01] [INFO] example.js#5: Hello, World! (Loaded server scripts)
+[23:40:01] [INFO] Loaded script server_scripts:example.js in 0.007 s
+[23:40:01] [INFO] Loaded 1/1 KubeJS server scripts in 0.013 s with 0 errors and 0 warnings
+[23:40:01] [INFO] Scripts loaded
+[23:40:01] [INFO] Initializing recipe event...
+[23:40:01] [INFO] Processing recipes...
+[23:40:01] [INFO] Found 1174 recipes in 22.71 ms
+[23:40:01] [INFO] example.js#32: Hello! The recipe event has fired!
+[23:40:01] [INFO] Posted recipe events in 9.819 ms
+[23:40:01] [INFO] Added 2 recipes, removed 0 recipes, modified 0 recipes, with 0 failed recipes in 14.39 ms
+[23:40:01] [INFO] ======== Debug output of all added recipes ========
+[23:40:01] [INFO] minecraft:kjs/stone: {"type":"minecraft:crafting_shaped","result":{"item":"minecraft:stone","count":3},"pattern":["A B"," C ","B A"],"key":{"A":{"item":"minecraft:andesite"},"B":{"item":"minecraft:diorite"},"C":{"item":"minecraft:granite"}}}
+[23:40:01] [INFO] minecraft:kjs/stone_2: {"type":"minecraft:crafting_shaped","result":{"item":"minecraft:stone","count":3},"pattern":["A B"," C ","B A"],"key":{"A":{"item":"minecraft:andesite"},"B":{"item":"minecraft:diorite"},"C":{"item":"minecraft:granite"}}}
+[23:40:01] [INFO] ======== Debug output of all modified recipes ========
+[23:40:01] [INFO] ======== Debug output of all removed recipes ========
+[23:40:02] [INFO] Server resource reload complete!

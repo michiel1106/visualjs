@@ -1,8 +1,8 @@
-[10:06:56] [INIT] KubeJS 2001.6.4-build.138; MC 2001 fabric
-[10:06:56] [INIT] Loaded plugins:
-[10:06:56] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricPlugin
-[10:06:56] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricClientPlugin
-[10:06:56] [INFO] example.js#5: Hello, World! (Loaded client scripts)
-[10:06:56] [INFO] Loaded script client_scripts:example.js in 0.001 s
-[10:06:56] [INFO] Loaded 1/1 KubeJS client scripts in 0.009 s with 0 errors and 0 warnings
-[10:06:57] [INFO] Client resource reload complete!
+[23:39:43] [INIT] KubeJS 2001.6.4-build.138; MC 2001 fabric
+[23:39:43] [INIT] Loaded plugins:
+[23:39:43] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricPlugin
+[23:39:43] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricClientPlugin
+[23:39:43] [INFO] example.js#5: Hello, World! (Loaded client scripts)
+[23:39:43] [INFO] Loaded script client_scripts:example.js in 0.001 s
+[23:39:43] [INFO] Loaded 1/1 KubeJS client scripts in 0.011 s with 0 errors and 0 warnings
+[23:39:44] [INFO] Client resource reload complete!

@@ -9,6 +9,8 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 
+import java.util.List;
+
 public class VisualJSClient {
 
 
@@ -32,7 +34,7 @@ public class VisualJSClient {
         ClientTickEvent.CLIENT_POST.register((minecraft -> {
 
             if (OPEN_SCREEN.consumeClick()) {
-                Minecraft.getInstance().setScreen(new VisualEditorScreenTest(Component.literal("editor")));
+                Minecraft.getInstance().setScreen(new VisualEditorScreenTest(List.of()));
             }
         }));
 
